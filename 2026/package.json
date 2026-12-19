@@ -1,0 +1,7 @@
+{
+  "name": "aoc-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advent of Code 2026 solutions in JavaScript",
+  "type": "commonjs"
+}
