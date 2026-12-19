@@ -6,6 +6,7 @@
 # My files
 input.txt
 output.txt
+/2026/inputs/*.txt
 
 # User-specific files
 *.rsuser
